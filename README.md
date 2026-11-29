@@ -105,7 +105,7 @@ GitHub: https://github.com/sherin712
 ![FIM Alert](screenshots/11-wazuh-fim-alert.png)
 
 ### 12. Security Events
-![Security Events](screenshots/12-security-events.png)
+![Security Events](screenshots/12-security-events.jpeg)
 
 ### 13.Home SOC Architecture
 ![SOC Architecture](screenshots/13-home-soc-architecture.png)
