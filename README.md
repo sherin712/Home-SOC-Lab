@@ -64,3 +64,51 @@ The lab was created to learn security monitoring, endpoint monitoring, log analy
 **Sherin Silvester**
 
 GitHub: https://github.com/sherin712
+
+## Project Screenshots
+
+### 1. Wazuh Login
+![Wazuh Login](screenshots/01-wazuh-login.png)
+
+### 2. Wazuh SIEM Dashboard
+![Wazuh Dashboard](screenshots/02-wazuh-dashboard.png)
+
+### 3. Wazuh Server Status
+![Server Status 1](screenshots/03-wazuh-server-status-1.png)
+
+![Server Status 2](screenshots/03-wazuh-server-status-2.png)
+
+![Server Status 3](screenshots/03-wazuh-server-status-3.png)
+
+### 4. Connected Agents
+![Agent List](screenshots/04-wazuh-agent-list.png)
+
+### 5. Windows Endpoint Monitoring
+![Windows Agent](screenshots/05-windows-agent-active.png)
+
+### 6. Ubuntu Endpoint Monitoring
+![Ubuntu Agent](screenshots/06-Ubuntu-agent-active.png)
+
+### 7. Kali Linux Endpoint
+![Kali Agent](screenshots/07-Kali-agent-active.png)
+
+### 8. Windows FIM Configuration
+![FIM Configuration](screenshots/08-windows-fim-configuration.png)
+
+### 9. Windows FIM Testing
+![FIM Testing](screenshots/09-windows-fim-testing.png)
+
+### 10. Windows File Verification
+![File Verification](screenshots/10-windows-file-verification.png)
+
+### 11. File Integrity Monitoring Alert
+![FIM Alert](screenshots/11-wazuh-fim-alert.png)
+
+### 12. Security Events
+![Security Events](screenshots/12-security-events.png)
+
+### 13.Home SOC Architecture
+![SOC Architecture](screenshots/13-home-soc-architecture.png)
+
+
+
